@@ -1,0 +1,63 @@
+/* .hero-container {
+  margin-top: 1em;
+  display: flex;
+  width: 100%;
+  height: 29rem;
+  justify-content: space-between;
+  gap: 5px;
+}
+
+.hero-cards-section {
+  width: 50%;
+  height: 100%;
+  position: relative;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+}
+
+.hero-cards-content {
+  position: absolute;
+  left: 3%;
+  top: 60%;
+  width: 50%;
+  height: 10rem;
+  display: flex;
+  flex-direction: column;
+  padding: 0.5em 1em;
+  justify-content: space-between;
+  background-color: #fff;
+  border-radius: 8px;
+}
+
+.hero-card-item {
+  margin: 0;
+} */
+
+/* For image fully covering the card */
+.object-fit-cover {
+  object-fit: cover;
+  height: 29rem;
+}
+
+/* White content box position */
+.hero-box {
+  left: 5%;
+  bottom: 10%;
+  width: 55%;
+}
+
+/* Responsive: content box center in mobile */
+@media (max-width: 768px) {
+  .object-fit-cover {
+    height: 22rem;
+  }
+
+  .hero-box {
+    width: 80%;
+    left: 10%;
+    bottom: 5%;
+  }
+}

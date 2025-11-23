@@ -1,0 +1,81 @@
+.container-fluid {
+  max-width: 1600px;
+}
+
+/* GRID SYSTEM (if needed later)
+.banner-blocks {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 2rem;
+}
+*/
+
+/* ---------- BANNER ---------- */
+.banner-ad {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.banner-ad .banner-content {
+  width: 65%;
+}
+
+.banner-ad-image {
+  width: 30%;
+  height: auto !important;
+  align-self: center;
+  object-fit: contain;
+}
+
+.banner-ad .banner-content .categories {
+  font-family: "Garamond";
+  font-size: 37px;
+  text-transform: capitalize;
+  color: var(--dark-color);
+}
+
+.banner-ad .banner-content .banner-title {
+  font-size: 33px;
+  letter-spacing: 0.02em;
+}
+
+.banner-ad .banner-content .sale {
+  position: relative;
+  display: inline-block;
+}
+
+.banner-ad .banner-content .sale:before {
+  content: "";
+  width: 80px;
+  border-bottom: 1px solid #111;
+  position: absolute;
+  bottom: 6px;
+}
+
+.banner-ad .banner-content .sale:after {
+  content: "SALE";
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}
+
+.bg-banner-first {
+  background-color: #f9ebe7;
+}
+
+.bg-banner-second {
+  background-color: #e6f3fa;
+}
+
+@media screen and (max-width: 991px) {
+  .categories {
+    background-color: red;
+  }
+}

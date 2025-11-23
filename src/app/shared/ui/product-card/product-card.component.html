@@ -1,0 +1,18 @@
+<div class="product-card" [ngClass]="cardStyle">
+
+    <div class="product-image">
+        <img [src]="data.image" [alt]="data.title" loading="lazy" />
+    </div>
+
+    <div class="product-info">
+        <h3 class="product-title">{{ data.title }}</h3>
+
+        <p class="product-price">
+            ₹{{ data.price }}
+            <span *ngIf="data.oldPrice" class="old-price">₹{{ data.oldPrice }}</span>
+        </p>
+
+        <button class="add-btn">Add to Cart</button>
+    </div>
+
+</div>

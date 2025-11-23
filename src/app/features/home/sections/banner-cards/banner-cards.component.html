@@ -1,0 +1,21 @@
+<section class="py-5">
+    <div class="container-fluid">
+        <div class="row">
+            @for (item of banners; track $index) {
+            <div class="col-md-6">
+                <div class="banner-ad" [ngClass]="item.bgClass">
+                    <div class="banner-content p-5">
+                        <div class="categories text-primary fs-3 fw-bold">
+                            {{item.offer}}
+                        </div>
+                        <h3 class="banner-title">{{item.title}}</h3>
+                        <p>{{item.description}}</p>
+                        <a [routerLink]="item.link" class="btn btn-dark text-uppercase">Shop Now</a>
+                    </div>
+                    <img [src]="item.image" class="banner-ad-image" alt="{{item.title}}">
+                </div>
+            </div>
+            }
+        </div>
+    </div>
+</section>
